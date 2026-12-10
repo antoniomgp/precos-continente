@@ -1,0 +1,272 @@
+{
+ "banana": {
+  "url": "https://www.continente.pt/produto/banana-continente-2597619.html",
+  "nome": "Banana Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "maca": {
+  "url": "https://www.continente.pt/produto/maca-vermelha-zero-desperdicio-continente-7909941.html",
+  "nome": "Maçã Vermelha Zero Desperdício Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "pera": {
+  "url": "https://www.continente.pt/produto/pera-rocha-zero-desperdicio-continente-7855771.html",
+  "nome": "Pera Rocha Zero Desperdício Continente 1 kg",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "laranja": {
+  "url": "https://www.continente.pt/produto/laranja-zero-desperdicio-continente-7998103.html",
+  "nome": "Laranja Zero Desperdício Continente 3 kg",
+  "gEmb": 3000,
+  "un": "emb"
+ },
+ "batata": {
+  "url": "https://www.continente.pt/produto/batata-branca-continente-5454781.html",
+  "nome": "Batata Branca Continente 3 kg",
+  "gEmb": 3000,
+  "un": "emb"
+ },
+ "batata_doce": {
+  "url": "https://www.continente.pt/produto/batata-doce-continente-2076703.html",
+  "nome": "Batata Doce Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "cenoura": {
+  "url": "https://www.continente.pt/produto/cenoura-continente-5063155.html",
+  "nome": "Cenoura Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "cebola": {
+  "url": "https://www.continente.pt/produto/cebola-branca-continente-3800768.html",
+  "nome": "Cebola Branca Continente 500 g",
+  "gEmb": 500,
+  "un": "emb"
+ },
+ "alface": {
+  "url": "https://www.continente.pt/produto/alface-lisa-continente-6579810.html",
+  "nome": "Alface Lisa Continente (unidade)",
+  "gEmb": 200,
+  "un": "emb"
+ },
+ "couveroxa": {
+  "url": "https://www.continente.pt/produto/couve-roxa-continente-2076776.html",
+  "nome": "Couve Roxa Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "tomate": {
+  "url": "https://www.continente.pt/produto/tomate-chucha-continente-2076838.html",
+  "nome": "Tomate Chucha Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "cogumelos": {
+  "url": "https://www.continente.pt/produto/cogumelo-branco-laminado-fresco-continente-6921739.html",
+  "nome": "Cogumelo Branco Laminado Fresco Continente 250 g",
+  "gEmb": 250,
+  "un": "emb"
+ },
+ "peito_frango": {
+  "url": "https://www.continente.pt/produto/peito-de-frango-continente-7069674.html",
+  "nome": "Peito de Frango Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "pernas": {
+  "url": "https://www.continente.pt/produto/perna-de-frango-continente-7069739.html",
+  "nome": "Perna de Frango Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "peru": {
+  "url": "https://www.continente.pt/produto/bifes-de-peru-continente-4460224.html",
+  "nome": "Bifes de Peru Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "peru_picado": {
+  "url": "https://www.continente.pt/produto/preparado-de-carne-picada-de-frango-lusiaves-5476343.html",
+  "nome": "Preparado de Carne Picada de Frango Lusiaves 400 g",
+  "gEmb": 400,
+  "un": "emb"
+ },
+ "picada": {
+  "url": "https://www.continente.pt/produto/preparado-de-carne-picada-mista-continente-8442977.html",
+  "nome": "Preparado de Carne Picada Mista Continente 465 g",
+  "gEmb": 465,
+  "un": "emb"
+ },
+ "lombo": {
+  "url": "https://www.continente.pt/produto/bifinhos-do-lombo-de-porco-continente-4927137.html",
+  "nome": "Bifinhos do Lombo de Porco Continente",
+  "gEmb": 1000,
+  "un": "kg"
+ },
+ "pescada": {
+  "url": "https://www.continente.pt/produto/filetes-de-pescada-do-cabo-ultracongelada-continente-4970019.html",
+  "nome": "Filetes de Pescada do Cabo Ultracongelada Continente 400 g",
+  "gEmb": 400,
+  "un": "emb"
+ },
+ "bacalhau": {
+  "url": "https://www.continente.pt/produto/bacalhau-desfiado-msc-demolhado-ultracongelado-continente-7291007.html",
+  "nome": "Bacalhau Desfiado MSC Demolhado Ultracongelado Continente 500 g",
+  "gEmb": 500,
+  "un": "emb"
+ },
+ "ovos": {
+  "url": "https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html",
+  "nome": "Ovos de Solo Classe M Continente 12 un",
+  "gEmb": 684,
+  "un": "emb"
+ },
+ "leite": {
+  "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-continente-8504295.html",
+  "nome": "Leite UHT Meio Gordo Continente 6 x 1 L",
+  "gEmb": 6000,
+  "un": "emb"
+ },
+ "leite_prot": {
+  "url": "https://www.continente.pt/produto/leite-proteina-sem-lactose-mimosa-7652960.html",
+  "nome": "Leite Proteína sem Lactose Mimosa 1 L",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "skyr": {
+  "url": "https://www.continente.pt/produto/iogurte-skyr-natural-continente-equilibrio-7636307.html",
+  "nome": "Iogurte Skyr Natural Continente Equilíbrio 400 g",
+  "gEmb": 400,
+  "un": "emb"
+ },
+ "queijo_fresco": {
+  "url": "https://www.continente.pt/produto/queijo-fresco-magro-continente-equilibrio-7506787.html",
+  "nome": "Queijo Fresco Magro Continente Equilíbrio 200 g",
+  "gEmb": 200,
+  "un": "emb"
+ },
+ "fiambre": {
+  "url": "https://www.continente.pt/produto/fiambre-de-peito-de-peru-fatiado-pack-familiar-continente-8199976.html",
+  "nome": "Fiambre de Peito de Peru Fatiado Pack Familiar Continente 300 g",
+  "gEmb": 300,
+  "un": "emb"
+ },
+ "queijo_fatias": {
+  "url": "https://www.continente.pt/produto/queijo-flamengo-light-fatiado-continente-equilibrio-4781831.html",
+  "nome": "Queijo Flamengo Light Fatiado Continente Equilíbrio 2 x 225 g",
+  "gEmb": 450,
+  "un": "emb"
+ },
+ "natas": {
+  "url": "https://www.continente.pt/produto/natas-para-culinaria-leve-continente-6189129.html",
+  "nome": "Natas para Culinária Leve Continente 200 ml",
+  "gEmb": 200,
+  "un": "emb"
+ },
+ "aveia": {
+  "url": "https://www.continente.pt/produto/flocos-de-aveia-integral-grossos-continente-equilibrio-8070073.html",
+  "nome": "Flocos de Aveia Integral Grossos Continente Equilíbrio 400 g",
+  "gEmb": 400,
+  "un": "emb"
+ },
+ "arroz": {
+  "url": "https://www.continente.pt/produto/arroz-agulha-continente-6927230.html",
+  "nome": "Arroz Agulha Continente 1 kg",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "massa": {
+  "url": "https://www.continente.pt/produto/massa-espirais-pack-poupanca-continente-8156329.html",
+  "nome": "Massa Espirais Pack Poupança Continente 1 kg",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "cuscuz": {
+  "url": "https://www.continente.pt/produto/couscous-continente-8940775.html",
+  "nome": "Couscous Continente 1 kg",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "lentilhas": {
+  "url": "https://www.continente.pt/produto/lentilhas-encarnadas-sem-casca-continente-bio-6869086.html",
+  "nome": "Lentilhas Encarnadas sem Casca Continente Bio 500 g",
+  "gEmb": 500,
+  "un": "emb"
+ },
+ "feijao": {
+  "url": "https://www.continente.pt/produto/feijao-encarnado-cozido-continente-2859501.html",
+  "nome": "Feijão Encarnado Cozido Continente 830 g",
+  "gEmb": 830,
+  "un": "emb"
+ },
+ "grao": {
+  "url": "https://www.continente.pt/produto/grao-de-bico-cozido-continente-2859737.html",
+  "nome": "Grão de Bico Cozido Continente 830 g",
+  "gEmb": 830,
+  "un": "emb"
+ },
+ "atum": {
+  "url": "https://www.continente.pt/produto/atum-ao-natural-continente-equilibrio-6604602.html",
+  "nome": "Atum ao Natural Continente Equilíbrio 385 g",
+  "gEmb": 385,
+  "un": "emb"
+ },
+ "polpa": {
+  "url": "https://www.continente.pt/produto/polpa-de-tomate-continente-4898365.html",
+  "nome": "Polpa de Tomate Continente 500 g",
+  "gEmb": 500,
+  "un": "emb"
+ },
+ "pao": {
+  "url": "https://www.continente.pt/produto/pao-de-forma-integral-com-codea-continente-7158639.html",
+  "nome": "Pão de Forma Integral com Côdea Continente 475 g",
+  "gEmb": 475,
+  "un": "emb"
+ },
+ "tortilhas": {
+  "url": "https://www.continente.pt/produto/tortilhas-de-trigo-integral-continente-7730878.html",
+  "nome": "Tortilhas de Trigo Integral Continente 320 g",
+  "gEmb": 320,
+  "un": "emb"
+ },
+ "ma": {
+  "url": "https://www.continente.pt/produto/manteiga-de-amendoim-cremosa-sem-gluten-continente-8252124.html",
+  "nome": "Manteiga de Amendoim Cremosa sem Glúten Continente 340 g",
+  "gEmb": 340,
+  "un": "emb"
+ },
+ "amendoim": {
+  "url": "https://www.continente.pt/produto/miolo-de-amendoim-torrado-continente-8112461.html",
+  "nome": "Miolo de Amendoim Torrado Continente 200 g",
+  "gEmb": 200,
+  "un": "emb"
+ },
+ "azeite": {
+  "url": "https://www.continente.pt/produto/azeite-virgem-extra-continente-7108347.html",
+  "nome": "Azeite Virgem Extra Continente 750 ml",
+  "gEmb": 750,
+  "un": "emb"
+ },
+ "congelados": {
+  "url": "https://www.continente.pt/produto/brocolos-continente-5249162.html",
+  "nome": "Brócolos Congelados Continente 1 kg",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "iogurte": {
+  "url": "https://www.continente.pt/produto/iogurte-zero--natural-continente-8856403.html",
+  "nome": "Iogurte natural magro (Longa Vida ou Continente Zero%) 8 × 125 g",
+  "gEmb": 1000,
+  "un": "emb"
+ },
+ "cornflakes": {
+  "url": "https://www.continente.pt/produto/cereais-corn-flakes-milho-continente-2539737.html",
+  "nome": "Corn Flakes Continente 500 g",
+  "gEmb": 500,
+  "un": "emb"
+ }
+}

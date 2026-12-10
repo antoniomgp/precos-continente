@@ -1,274 +1,274 @@
 {
- "atualizado": "2026-12-10T12:33:00+00:00",
+ "atualizado": "2026-12-10T12:44:36+00:00",
  "produtos": {
   "banana": {
    "preco": 1.19,
    "url": "https://www.continente.pt/produto/banana-continente-2597619.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "maca": {
    "preco": 1.59,
    "url": "https://www.continente.pt/produto/maca-vermelha-zero-desperdicio-continente-7909941.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "pera": {
    "preco": 1.59,
    "url": "https://www.continente.pt/produto/pera-rocha-zero-desperdicio-continente-7855771.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "laranja": {
    "preco": 2.97,
    "url": "https://www.continente.pt/produto/laranja-zero-desperdicio-continente-7998103.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "batata": {
    "preco": 3.99,
    "url": "https://www.continente.pt/produto/batata-branca-continente-5454781.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "batata_doce": {
-   "preco": 2.49,
+   "preco": 1.99,
    "url": "https://www.continente.pt/produto/batata-doce-continente-2076703.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2026-12-14",
    "ok": true
   },
   "cenoura": {
    "preco": 1.09,
    "url": "https://www.continente.pt/produto/cenoura-continente-5063155.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "cebola": {
    "preco": 1.9,
    "url": "https://www.continente.pt/produto/cebola-branca-continente-3800768.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "alface": {
    "preco": 1.29,
    "url": "https://www.continente.pt/produto/alface-lisa-continente-6579810.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "couveroxa": {
    "preco": 1.59,
    "url": "https://www.continente.pt/produto/couve-roxa-continente-2076776.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "tomate": {
    "preco": 2.19,
    "url": "https://www.continente.pt/produto/tomate-chucha-continente-2076838.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "cogumelos": {
    "preco": 1.55,
    "url": "https://www.continente.pt/produto/cogumelo-branco-laminado-fresco-continente-6921739.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "peito_frango": {
    "preco": 6.49,
    "url": "https://www.continente.pt/produto/peito-de-frango-continente-7069674.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "pernas": {
    "preco": 4.79,
    "url": "https://www.continente.pt/produto/perna-de-frango-continente-7069739.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "peru": {
    "preco": 8.99,
    "url": "https://www.continente.pt/produto/bifes-de-peru-continente-4460224.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "peru_picado": {
    "preco": 3.09,
    "url": "https://www.continente.pt/produto/preparado-de-carne-picada-de-frango-lusiaves-5476343.html",
-   "validoAte": "2026-11-30",
+   "validoAte": "2026-12-14",
    "ok": true
   },
   "picada": {
    "preco": 4.39,
    "url": "https://www.continente.pt/produto/preparado-de-carne-picada-mista-continente-8442977.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "lombo": {
    "preco": 6.99,
    "url": "https://www.continente.pt/produto/bifinhos-do-lombo-de-porco-continente-4927137.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "pescada": {
    "preco": 3.99,
    "url": "https://www.continente.pt/produto/filetes-de-pescada-do-cabo-ultracongelada-continente-4970019.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "bacalhau": {
    "preco": 9.49,
    "url": "https://www.continente.pt/produto/bacalhau-desfiado-msc-demolhado-ultracongelado-continente-7291007.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "ovos": {
    "preco": 2.99,
    "url": "https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "leite": {
    "preco": 5.1,
    "url": "https://www.continente.pt/produto/leite-uht-meio-gordo-continente-8504295.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "leite_prot": {
    "preco": 1.99,
    "url": "https://www.continente.pt/produto/leite-proteina-sem-lactose-mimosa-7652960.html",
-   "validoAte": "2026-11-30",
+   "validoAte": "2026-12-14",
    "ok": true
   },
   "skyr": {
    "preco": 2.09,
    "url": "https://www.continente.pt/produto/iogurte-skyr-natural-continente-equilibrio-7636307.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "queijo_fresco": {
    "preco": 1.15,
    "url": "https://www.continente.pt/produto/queijo-fresco-magro-continente-equilibrio-7506787.html",
-   "validoAte": "2026-11-30",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "fiambre": {
    "preco": 3.49,
    "url": "https://www.continente.pt/produto/fiambre-de-peito-de-peru-fatiado-pack-familiar-continente-8199976.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "queijo_fatias": {
-   "preco": 3.99,
+   "preco": 4.19,
    "url": "https://www.continente.pt/produto/queijo-flamengo-light-fatiado-continente-equilibrio-4781831.html",
-   "validoAte": "2026-11-30",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "natas": {
    "preco": 0.84,
    "url": "https://www.continente.pt/produto/natas-para-culinaria-leve-continente-6189129.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "aveia": {
    "preco": 0.79,
    "url": "https://www.continente.pt/produto/flocos-de-aveia-integral-grossos-continente-equilibrio-8070073.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "arroz": {
    "preco": 1.15,
    "url": "https://www.continente.pt/produto/arroz-agulha-continente-6927230.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "massa": {
    "preco": 1.39,
    "url": "https://www.continente.pt/produto/massa-espirais-pack-poupanca-continente-8156329.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "cuscuz": {
    "preco": 1.79,
    "url": "https://www.continente.pt/produto/couscous-continente-8940775.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "lentilhas": {
    "preco": 1.99,
    "url": "https://www.continente.pt/produto/lentilhas-encarnadas-sem-casca-continente-bio-6869086.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "feijao": {
-   "preco": 1.19,
+   "preco": 1.09,
    "url": "https://www.continente.pt/produto/feijao-encarnado-cozido-continente-2859501.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2026-12-14",
    "ok": true
   },
   "grao": {
-   "preco": 1.19,
+   "preco": 1.09,
    "url": "https://www.continente.pt/produto/grao-de-bico-cozido-continente-2859737.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2026-12-14",
    "ok": true
   },
   "atum": {
    "preco": 2.74,
    "url": "https://www.continente.pt/produto/atum-ao-natural-continente-equilibrio-6604602.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "polpa": {
    "preco": 0.99,
    "url": "https://www.continente.pt/produto/polpa-de-tomate-continente-4898365.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "pao": {
    "preco": 0.99,
    "url": "https://www.continente.pt/produto/pao-de-forma-integral-com-codea-continente-7158639.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "tortilhas": {
    "preco": 1.39,
    "url": "https://www.continente.pt/produto/tortilhas-de-trigo-integral-continente-7730878.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "ma": {
    "preco": 2.19,
    "url": "https://www.continente.pt/produto/manteiga-de-amendoim-cremosa-sem-gluten-continente-8252124.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "amendoim": {
    "preco": 1.15,
    "url": "https://www.continente.pt/produto/miolo-de-amendoim-torrado-continente-8112461.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "azeite": {
-   "preco": 3.65,
+   "preco": 3.45,
    "url": "https://www.continente.pt/produto/azeite-virgem-extra-continente-7108347.html",
-   "validoAte": "2027-12-28",
+   "validoAte": "2027-01-04",
    "ok": true
   },
   "congelados": {
    "preco": 1.89,
    "url": "https://www.continente.pt/produto/brocolos-continente-5249162.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "iogurte": {
    "preco": 1.79,
    "url": "https://www.continente.pt/produto/iogurte-zero--natural-continente-8856403.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   },
   "cornflakes": {
    "preco": 1.75,
    "url": "https://www.continente.pt/produto/cereais-corn-flakes-milho-continente-2539737.html",
-   "validoAte": "2027-11-28",
+   "validoAte": "2027-12-10",
    "ok": true
   }
  }
